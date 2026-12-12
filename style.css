@@ -1,0 +1,495 @@
+/* ADD YOUR CUSTOM CSS TO THIS FILE BELOW */
+
+.poiret-one-regular {
+  font-family: "Poiret One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+.butterfly-kids-regular {
+  font-family: "Butterfly Kids", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.navbar,
+.navbar .nav-link,
+.navbar .navbar-brand,
+.book-btn {
+  font-family: 'poiret one', sans-serif;
+}
+
+.navbar .nav-row {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 24px;
+}
+
+.navbar .navbar-nav.nav-pages {
+  display: flex !important;
+  flex-direction: row !important;   /* forces the links side by side */
+  flex-wrap: nowrap;
+  gap: 20px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar .nav-pages .nav-item {
+  display: inline-block;
+}
+
+.navbar .nav-pages .nav-link {
+  padding: 8px 4px;
+  white-space: nowrap;              /* keeps "About Me" on one line */
+}
+
+.navbar {
+  background-color: #720026 !important;
+}
+
+.navbar,
+.navbar .navbar-brand,
+.navbar .nav-link,
+.navbar .nav-link.active,
+.nav-icons a {
+  color: #FF9B54 !important;
+}
+
+.nav-icons {
+  display: flex;
+  gap: 28px;              /* was 14px, raise or lower to taste */
+  font-size: 1.2rem;
+  margin-left: auto;
+}
+
+/* Nav hover color */
+.navbar .navbar-brand:hover,
+.navbar .nav-link:hover,
+.navbar .nav-link.active:hover,
+.nav-icons a:hover {
+  color: #ffffff !important;
+}
+
+/* Smooth fade between colors */
+.navbar .navbar-brand,
+.navbar .nav-link,
+.nav-icons a {
+  transition: color 0.2s;
+}
+
+.book-btn {
+  background-color: #CE4257;
+  color: #720026 !important;
+  border: 2px solid #CE4257;
+  padding: 8px 18px;
+  margin-left: 12px;
+  border-radius: 20px;
+  text-decoration: none;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.book-btn:hover,
+.book-btn:active,
+.book-btn:focus {
+  background-color: #720026;
+  color: #CE4257 !important;
+  border-color: #CE4257;
+}
+
+body {background-color: #ffe5cb }
+
+body {
+  font-family: 'Poiret One', sans-serif;
+}
+h1, h2, h3 {
+  font-family: 'Butterfly Kids', cursive;
+}
+
+h1 {font-size: 50px}
+
+ .clearfix-heading {
+  clear: both;
+}
+
+h2 {
+	font-size: 40px;
+}
+
+h3 {
+	font-size: 30px;
+}
+
+h1 {
+  text-align: center;
+  padding-left: 30px;
+  padding-right: 30px;
+}
+
+h2, h2 {
+	text-align: left;
+	padding-left: 50px;
+	padding-right: 50p;
+}
+
+h3 {
+	padding-left: 75px;
+	padding-right: 75px;
+}
+
+p {
+  padding-left: 40px;
+  padding-right: 40px;
+}
+
+p1 {
+	padding-left: 100px;
+	padding-right: 100px;
+}
+
+.with-bullets {
+  list-style: disc;
+  padding-left: 75px;
+}
+
+ul {
+  list-style: none;
+  padding-left: 0;
+}
+.no-bullets {
+  list-style: none;
+  padding-left: 75px;
+}
+
+ul {
+  display: flex;
+  flex-direction: column; /* Keeps items stacked vertically */
+  gap: 12px; /* Adds exact space only between items */
+}
+
+.row img {
+  object-fit: cover;
+  max-height: 400px;
+}
+
+.price-list {
+  list-style: none;
+  padding: 0;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.price-list li {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  margin-bottom: 14px;
+  font-size: 1.4rem;
+}
+
+/* The dotted line */
+.price-list li::after {
+  content: "";
+  order: 1;
+  flex: 1;
+  border-bottom: 3px dotted #720026;
+}
+
+.price-list .service {
+  order: 0;
+}
+
+.price-list .price {
+  order: 2;
+  color: #720026;
+  font-weight: bold;
+}
+
+.about-photo {
+	border: 6px double #720026;
+}
+
+/* ---------- Footer ---------- */
+.site-footer {
+  background-color: #720026;
+  color: #FF9B54;
+  font-family: 'Poiret One', sans-serif;
+  padding: 32px 24px 20px;
+  margin-top: 40px;
+  text-align: center;
+}
+
+.footer-inner {
+  max-width: 900px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.footer-brand {
+  font-size: 1.6rem;
+}
+
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px 28px;
+}
+
+.footer-links a,
+.footer-icons a {
+  color: #FF9B54;
+  text-decoration: none;
+}
+
+.footer-links a:hover,
+.footer-icons a:hover {
+  color: #fff;
+}
+
+.footer-icons {
+  display: flex;
+  gap: 28px;
+  font-size: 1.3rem;
+}
+
+.footer-copy {
+  margin: 8px 0 0;
+  padding: 0;
+  font-size: 0.9rem;
+  border-top: 1px solid rgba(255, 155, 84, 0.4);
+  padding-top: 14px;
+  width: 100%;
+}
+
+.carousel-holiday {
+  max-width: 700px;
+  margin: 24px auto;
+}
+
+.carousel-holiday img {
+  height: 450px;
+  object-fit: cover;
+}
+
+.carousel-holiday img {
+  object-fit: cover;
+  object-position: center;   /* try top, bottom, or center */
+
+}
+.carousel-2026 {
+  max-width: 700px;
+  margin: 24px auto;
+}
+
+.carousel-2026 img {
+  height: 450px;
+  object-fit: cover;
+}
+
+.carousel-2026 img {
+  object-fit: cover;
+  object-position: center;   /* try top, bottom, or center */
+  
+}
+
+.carousel-2025 {
+  max-width: 700px;
+  margin: 24px auto;
+}
+
+.carousel-2025 img {
+  height: 450px;
+  object-fit: cover;
+}
+
+.carousel-2025 img {
+  object-fit: cover;
+  object-position: center;   /* try top, bottom, or center */
+  
+}
+
+
+.carousel-2024 {
+  max-width: 700px;
+  margin: 24px auto;
+}
+
+.carousel-2024 img {
+  height: 450px;
+  object-fit: cover;
+}
+
+.carousel-2024 img {
+  object-fit: cover;
+  object-position: center;   /* try top, bottom, or center */
+  
+}
+
+
+/* ---------- Booking page ---------- */
+.booking-wrap {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 24px 24px 20px;
+}
+
+.booking-wrap h1 {
+  padding: 0;
+}
+
+.booking-intro {
+  text-align: center;
+  font-size: 1.2rem;
+  padding: 0;
+  margin-bottom: 24px;
+}
+
+.booking-form {
+  background-color: #fff5ea;
+  border: 4px solid #720026;
+  border-radius: 12px;
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  flex: 1;
+}
+
+.form-row-2 {
+  display: flex;
+  gap: 18px;
+}
+
+.booking-form label {
+  color: #720026;
+  font-size: 1.2rem;
+}
+
+.booking-form input,
+.booking-form select,
+.booking-form textarea {
+  font-family: 'Poiret One', sans-serif;
+  font-size: 1.1rem;
+  color: #720026;
+  background-color: #ffffff;
+  border: 2px solid #720026;
+  border-radius: 8px;
+  padding: 10px 12px;
+  width: 100%;
+}
+
+.booking-form input:focus,
+.booking-form select:focus,
+.booking-form textarea:focus {
+  outline: none;
+  border-color: #CE4257;
+  box-shadow: 0 0 0 3px rgba(206, 66, 87, 0.3);
+}
+
+/* Matches the Book Now button */
+.submit-btn {
+  font-family: 'Poiret One', sans-serif;
+  font-size: 1.3rem;
+  font-weight: bold;
+  background-color: #CE4257;
+  color: #720026;
+  border: 2px solid #CE4257;
+  border-radius: 20px;
+  padding: 10px 24px;
+  cursor: pointer;
+  align-self: center;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.submit-btn:hover,
+.submit-btn:focus {
+  background-color: #720026;
+  color: #CE4257;
+}
+
+.form-note {
+  text-align: center;
+  font-size: 1rem;
+  padding: 0;
+  margin: 0;
+}
+
+/* ---------- Booking confirmation ---------- */
+.booking-confirm {
+  background-color: #fff5ea;
+  border: 4px solid #720026;
+  border-radius: 12px;
+  padding: 28px;
+  text-align: center;
+}
+
+.booking-confirm h2 {
+  text-align: center;
+  padding: 0;
+}
+
+.booking-confirm p {
+  font-size: 1.2rem;
+  padding: 0;
+}
+
+/* Lets the hidden attribute override display: flex */
+.booking-form[hidden],
+.booking-confirm[hidden] {
+  display: none;
+}
+
+/* Stack the paired fields on phones */
+@media (max-width: 600px) {
+  .form-row-2 {
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 768px) {
+  .navbar .nav-row {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+  }
+
+  .navbar .navbar-nav.nav-pages {
+    flex-wrap: wrap;
+    justify-content: center;
+    width: 100%;
+    order: 3;              /* page links drop to their own row */
+  }
+
+  .nav-icons {
+    margin-left: 0;
+    gap: 20px;
+  }
+
+  .book-btn {
+    margin-left: 0;
+  }
+}
+
+@media (max-width: 600px) {
+  h1 { font-size: 36px; }
+  h2 { font-size: 30px; }
+}
+@media (max-width: 600px) {
+  p { padding-left: 16px; padding-right: 16px; }
+  h2, h3 { padding-left: 16px; padding-right: 16px; }
+  .with-bullets { padding-left: 32px; }
+}
